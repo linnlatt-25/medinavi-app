@@ -1,0 +1,478 @@
+{
+  "@@locale": "en",
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Asking the user what Language would they like to start the app with"
+  },
+  "getStarted": "Get Started",
+  "@getStarted": {
+    "description": "The text to go to the SignUp and Login screen"
+  },
+  "chooseLanguage": "Choose the Language",
+  "@chooseLanguage": {
+    "description": "Shows the title of the language selection box when the language selection is pressed"
+  },
+  "selectedLanguage": "English is selected",
+  "@selectedLanguage": {
+    "description": "Shows what language is selected in the messagebox"
+  },
+  "languageSelectedMessage": "{language} is selected",
+  "@languageSelectedMessage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Text for Login"
+  },
+  "loginAs": "Logged in as {email}",
+  "@loginAs": {
+    "description": "After logged the snackbar will show logged in as email",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "signedUpAs": "Singed up as {email}",
+  "@signedUpAs": {
+    "description": "After signed up the snackbar will show signed up as email",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "enterEmail": "Please enter your email",
+  "@enterEmail": {
+    "description": "When user is not filling email, this message will be shown"
+  },
+  "invalidEmail": "Invalid email format",
+  "@invalidEmail": {
+    "description": "When user input invalid method, this message will show"
+  },
+  "enteredPasswordMessage": "Enter Password",
+  "enteredPasswordErrorMessage": "Password must have at least 6 characters",
+  "confirmPasswordMessage": "Confirm Password",
+  "confirmPasswordErrorMessage": "Password and Confirm Password are not matched",
+  "logOut": "Logout",
+  "@logOut": {
+    "description": "Text for Logout"
+  },
+  "signUp": "SignUp",
+  "@signUp": {
+    "description": "Text for SignUp"
+  },
+  "newSignUp": "Don't have an account? SignUp",
+  "@newSignUp": {
+    "description": "Text for SignUp new users"
+  },
+  "oldLogin": "Already have an account! Login",
+  "@oldLogin": {
+    "description": "Text for old users to login"
+  },
+  "emailAddress": "Email Address",
+  "@emailAddress": {
+    "description": "Input for email address"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Adding password for the mail"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Adding the same password for confirmation"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Title of the endDrawer from the appbar in Login screen"
+  },
+  "medicalServices": "Medical Services",
+  "currentLocation": "Current Location",
+  "language": "Language",
+  "logout": "Logout",
+  "foundNearby": "Found {count} nearby",
+  "@foundNearby": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "within5km": "Within 5km",
+  "kmAway": "{distance} km away",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "open": "Open",
+  "closed": "Closed",
+  "viewOnMap": "View on Map",
+  "call": "Call",
+  "directions": "Directions",
+  "address": "Address",
+  "openNow": "Open Now",
+  "away": "{distance} km away",
+  "@away": {
+    "placeholders": {
+      "distance": {
+        "type": "Object"
+      }
+    }
+  },
+  "getDirections": "Get Directions",
+  "updateRoute": "Update Route",
+  "visitWebsite": "Visit Website",
+  "wheelchairAccessible": "Wheelchair accessible",
+  "limitedWheelchairAccess": "Limited wheelchair access",
+  "openInGoogleMaps": "Open in Google Maps",
+  "noPhoneAvailable": "No phone number available for this service",
+  "invalidPhoneFormat": "Invalid phone number format",
+  "cannotOpenPhoneDialer": "Cannot open phone dialer",
+  "errorOpeningMaps": "Unable to open Google Maps",
+  "categoryGeneralServices": "General Services",
+  "categorySpecializedServices": "Specialized Services",
+  "categorySurgicalServices": "Surgical Services",
+  "categoryRehabilitationServices": "Rehabilitation Services",
+  "categoryDiagnosticServices": "Diagnostic Services",
+  "categoryEmergencyServices": "Emergency Services",
+  "categoryMaternityWomensHealth": "Maternity & Women's Health",
+  "categoryPharmacyServices": "Pharmacy Services",
+  "categoryMentalHealthServices": "Mental Health Services",
+  "categoryAlternativeMedicine": "Alternative Medicine",
+  "serviceGeneralMedicine": "General Medicine",
+  "serviceEmergencyCare": "Emergency Care",
+  "serviceFamilyMedicine": "Family Medicine",
+  "servicePreventativeMedicine": "Preventative Medicine",
+  "serviceHealthCheckups": "Health Check-ups",
+  "serviceUrgentCare": "Urgent Care",
+  "serviceCardiology": "Cardiology",
+  "serviceDermatology": "Dermatology",
+  "serviceEndocrinology": "Endocrinology",
+  "serviceGastroenterology": "Gastroenterology",
+  "serviceHematology": "Hematology",
+  "serviceNephrology": "Nephrology",
+  "serviceNeurology": "Neurology",
+  "serviceObstetricsGynecology": "Obstetrics and Gynecology",
+  "serviceOphthalmology": "Ophthalmology",
+  "serviceOrthopedics": "Orthopedics",
+  "servicePediatrics": "Pediatrics",
+  "servicePsychiatry": "Psychiatry",
+  "serviceRheumatology": "Rheumatology",
+  "servicePulmonology": "Pulmonology",
+  "serviceUrology": "Urology",
+  "serviceGeneralSurgery": "General Surgery",
+  "serviceCardiacSurgery": "Cardiac Surgery",
+  "serviceOrthopedicSurgery": "Orthopedic Surgery",
+  "serviceNeurosurgery": "Neurosurgery",
+  "servicePlasticSurgery": "Plastic Surgery",
+  "servicePediatricSurgery": "Pediatric Surgery",
+  "serviceObstetricSurgery": "Obstetric Surgery",
+  "serviceTraumaSurgery": "Trauma Surgery",
+  "servicePhysicalTherapy": "Physical Therapy",
+  "serviceOccupationalTherapy": "Occupational Therapy",
+  "serviceSpeechTherapy": "Speech Therapy",
+  "serviceCardiacRehabilitation": "Cardiac Rehabilitation",
+  "serviceNeurologicalRehabilitation": "Neurological Rehabilitation",
+  "serviceLaboratoryTests": "Laboratory Tests",
+  "serviceRadiology": "Radiology",
+  "servicePathology": "Pathology",
+  "serviceEndoscopy": "Endoscopy",
+  "serviceECG": "ECG",
+  "serviceEEG": "EEG",
+  "serviceEmergencyRoom": "Emergency Room (ER)",
+  "serviceTraumaCare": "Trauma Care",
+  "serviceICU": "Intensive Care Unit (ICU)",
+  "serviceBurnUnit": "Burn Unit",
+  "serviceObstetrics": "Obstetrics",
+  "serviceGynecology": "Gynecology",
+  "serviceFamilyPlanning": "Family Planning",
+  "serviceBreastHealth": "Breast Health",
+  "servicePrescriptionMedications": "Prescription Medications",
+  "serviceOTCMedications": "Over-the-Counter Medications",
+  "serviceVaccinations": "Vaccinations",
+  "servicePharmaceuticalConsultations": "Pharmaceutical Consultations",
+  "serviceCompoundingPharmacy": "Compounding Pharmacy",
+  "serviceHerbalMedicine": "Herbal Medicine",
+  "serviceCounseling": "Counseling",
+  "servicePsychotherapy": "Psychotherapy",
+  "serviceAddictionTreatment": "Addiction Treatment",
+  "serviceSupportGroups": "Support Groups",
+  "serviceBehavioralTherapy": "Behavioral Therapy",
+  "serviceAcupuncture": "Acupuncture",
+  "serviceChiropracticCare": "Chiropractic Care",
+  "serviceMassageTherapy": "Massage Therapy",
+  "serviceNaturopathy": "Naturopathy",
+  "serviceHomeopathy": "Homeopathy",
+  "selectPrefecture": "Select Prefecture",
+  "selectCity": "Select City",
+  "selectWard": "Select Ward",
+  "useCurrentLocation": "Use Current Location",
+  "prefectures": "Prefectures",
+  "citiesDistricts": "Cities / Districts",
+  "wardsAreas": "Wards / Areas",
+  "allOf": "All of {location}",
+  "@allOf": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "searchEntirePrefecture": "Search entire prefecture",
+  "searchEntireCity": "Search entire city",
+  "locationError": "Unable to get location. Please enable location services and grant permission.",
+  "selectLocationError": "Please select a location or enable location services.",
+  "noServicesFound": "No services found",
+  "tryDifferentLocation": "Try searching in a different location or service type.",
+  "retry": "Retry",
+  "gettingLocation": "Getting your location...",
+  "locationNotAvailable": "Location not available",
+  "pullDownToRefresh": "Pull down to refresh or select a location to find nearby medical services",
+  "prefectureTokyo": "Tokyo",
+  "prefectureOsaka": "Osaka",
+  "prefectureKyoto": "Kyoto",
+  "prefectureHokkaido": "Hokkaido",
+  "prefectureFukuoka": "Fukuoka",
+  "prefectureYokohama": "Yokohama",
+  "prefectureNagoya": "Nagoya",
+  "prefectureKobe": "Kobe",
+  "prefectureHiroshima": "Hiroshima",
+  "prefectureSendai": "Sendai",
+  "prefectureChiba": "Chiba",
+  "prefectureKanagawa": "Kanagawa",
+  "prefectureSaitama": "Saitama",
+  "prefectureShizuoka": "Shizuoka",
+  "prefectureAichi": "Aichi",
+  "prefectureHyogo": "Hyogo",
+  "prefectureNiigata": "Niigata",
+  "prefectureMiyagi": "Miyagi",
+  "prefectureNagano": "Nagano",
+  "prefectureGifu": "Gifu",
+  "prefectureGunma": "Gunma",
+  "prefectureTochigi": "Tochigi",
+  "prefectureIbaraki": "Ibaraki",
+  "prefectureOkayama": "Okayama",
+  "prefectureKumamoto": "Kumamoto",
+  "prefectureKagoshima": "Kagoshima",
+  "prefectureOkinawa": "Okinawa",
+  "prefectureNara": "Nara",
+  "prefectureShiga": "Shiga",
+  "prefectureMie": "Mie",
+  "prefectureWakayama": "Wakayama",
+  "prefectureYamaguchi": "Yamaguchi",
+  "prefectureEhime": "Ehime",
+  "prefectureKagawa": "Kagawa",
+  "prefectureTokushima": "Tokushima",
+  "prefectureKochi": "Kochi",
+  "prefectureFukushima": "Fukushima",
+  "prefectureYamagata": "Yamagata",
+  "prefectureIwate": "Iwate",
+  "prefectureAkita": "Akita",
+  "prefectureAomori": "Aomori",
+  "prefectureIshikawa": "Ishikawa",
+  "prefectureFukui": "Fukui",
+  "prefectureToyama": "Toyama",
+  "prefectureYamanashi": "Yamanashi",
+  "prefectureSaga": "Saga",
+  "prefectureNagasaki": "Nagasaki",
+  "prefectureOita": "Oita",
+  "prefectureMiyazaki": "Miyazaki",
+  "cityShibuya": "Shibuya",
+  "cityShinjuku": "Shinjuku",
+  "cityChiyoda": "Chiyoda",
+  "cityMinato": "Minato",
+  "citySetagaya": "Setagaya",
+  "cityKita": "Kita",
+  "cityChuo": "Chuo",
+  "cityTennoji": "Tennoji",
+  "cityShimogyo": "Shimogyo",
+  "cityHigashiyama": "Higashiyama",
+  "citySakyo": "Sakyo",
+  "citySapporo": "Sapporo",
+  "cityHakodate": "Hakodate",
+  "cityAsahikawa": "Asahikawa",
+  "cityHakata": "Hakata",
+  "cityTenjin": "Tenjin",
+  "cityNaka": "Naka",
+  "wardShibuya": "Shibuya Ward",
+  "wardShinjuku": "Shinjuku Ward",
+  "wardChiyoda": "Chiyoda Ward",
+  "wardTennoji": "Tennoji Ward",
+  "areaHarajuku": "Harajuku",
+  "areaEbisu": "Ebisu",
+  "areaKabukicho": "Kabukicho",
+  "areaYotsuya": "Yotsuya",
+  "areaMarunouchi": "Marunouchi",
+  "areaAkihabara": "Akihabara",
+  "areaKanda": "Kanda",
+  "areaRoppongi": "Roppongi",
+  "areaAzabu": "Azabu",
+  "areaOdaiba": "Odaiba",
+  "areaShimokitazawa": "Shimokitazawa",
+  "areaSangenjaya": "Sangenjaya",
+  "areaUmeda": "Umeda",
+  "areaNakanoshima": "Nakanoshima",
+  "areaNamba": "Namba",
+  "areaShinsaibashi": "Shinsaibashi",
+  "areaDotonbori": "Dotonbori",
+  "areaAbeno": "Abeno",
+  "areaKyotoStation": "Kyoto Station Area",
+  "areaGion": "Gion",
+  "areaKiyomizu": "Kiyomizu",
+  "areaGinkakuji": "Ginkakuji Area",
+  "areaChuo": "Chuo",
+  "areaKita": "Kita",
+  "areaSusukino": "Susukino",
+  "areaHakataStation": "Hakata Station Area",
+  "areaCanal": "Canal City",
+  "areaTenjinCentral": "Tenjin Central",
+  "areaChinatown": "Chinatown",
+  "areaMinatoMirai": "Minato Mirai",
+  "chatbotWelcome": "Hello! I'm your medical assistant. You can speak to me or type your questions. How can I help you today?",
+  "medicalAssistant": "Medical Assistant",
+  "detailed": "Detailed",
+  "quick": "Quick",
+  "responseType": "Response Type",
+  "quickMode": "Quick Mode",
+  "quickModeDesc": "Fast, concise responses",
+  "detailedMode": "Detailed Mode",
+  "detailedModeDesc": "Comprehensive medical information",
+  "quickModeActivated": "Quick mode activated",
+  "detailedModeActivated": "Detailed mode activated",
+  "chatCleared": "Chat history cleared",
+  "clearChatTitle": "Clear Chat",
+  "clearChatMessage": "Start a new conversation? Current chat will be cleared.",
+  "clearChatCancel": "Cancel",
+  "clearChatConfirm": "Clear",
+  "thinking": "Thinking...",
+  "overloaded": "The service is currently overloaded. Please try again later.",
+  "errorOccurred": "An error occurred. Please try again.",
+  "networkError": "Network error. Please check your connection.",
+  "speechNotAvailable": "Speech recognition is not available",
+  "micPermissionRequired": "Microphone permission is required for voice input",
+  "voiceInputError": "Voice input error occurred",
+  "processing": "Got it. Processing.",
+  "listening": "Listening...",
+  "typeOrSpeak": "Type or speak your symptoms",
+  "you": "You",
+  "assistant": "Assistant",
+  "findNearbyFacilities": "🏥 Find Nearby Facilities",
+  "noDepartmentDetected": "No medical department was recommended yet. Please describe your symptoms first.",
+  "askAssistant": "Ask AI Assistant",
+  "searchingForService": "Searching for {service}...",
+  "@searchingForService": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "medicineReminderTitle": "Medicine Reminder",
+  "reminderEmptyTitle": "No Reminders Yet",
+  "reminderEmptySubtitle": "Tap + to add a reminder",
+  "reminderAddedMessage": "Reminder added",
+  "reminderUpdatedMessage": "Reminder updated",
+  "reminderNotificationBody": "Time to take your medicine - dose {index}",
+  "@reminderNotificationBody": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderNotificationChannelName": "Medicine Reminder",
+  "reminderNotificationChannelDescription": "Reminds you to take your medicine",
+  "reminderDoseMorning": "Morning",
+  "reminderDoseNoon": "Noon",
+  "reminderDoseEvening": "Evening",
+  "reminderDoseNight": "Night",
+  "remindersTabLabel": "Reminders",
+  "reminderPhotoPickError": "Failed to get photo: {error}",
+  "@reminderPhotoPickError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAddPhotoTitle": "Add Photo",
+  "reminderPhotoFromCamera": "Take a photo",
+  "reminderPhotoFromGallery": "Choose from gallery",
+  "reminderPhotoRemove": "Remove photo",
+  "reminderRepeatSettingsTitle": "Repeat",
+  "reminderRepeatNever": "No repeat",
+  "reminderRepeatEveryday": "Every day",
+  "reminderRepeatWeekdays": "Weekdays",
+  "reminderRepeatWeekends": "Weekends",
+  "reminderRepeatCustomOption": "Custom...",
+  "reminderRepeatDone": "Done",
+  "reminderSelectDays": "Select days",
+  "reminderDayMonShort": "Mon",
+  "reminderDayTueShort": "Tue",
+  "reminderDayWedShort": "Wed",
+  "reminderDayThuShort": "Thu",
+  "reminderDayFriShort": "Fri",
+  "reminderDaySatShort": "Sat",
+  "reminderDaySunShort": "Sun",
+  "reminderDaySeparator": ", ",
+  "reminderEveryWeekDays": "Every week {days}",
+  "@reminderEveryWeekDays": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAddTitle": "Add Reminder",
+  "reminderEditTitle": "Edit Reminder",
+  "reminderMedicineNameLabel": "Medicine name",
+  "reminderMedicineNameHint": "e.g. Vitamin C, Aspirin",
+  "reminderPhotoLabel": "Medicine photo",
+  "reminderPhotoOptional": "(Optional)",
+  "reminderAddPhotoButton": "Add photo",
+  "reminderTimeLabel": "Time",
+  "reminderRepeatLabel": "Repeat",
+  "reminderMealTimingLabel": "Meal timing",
+  "reminderMealTimingNone": "None",
+  "reminderMealTimingBeforeTitle": "Before meal",
+  "reminderMealTimingBeforeSubtitle": "Take 30 minutes before meals",
+  "reminderMealTimingAfterTitle": "After meal",
+  "reminderMealTimingAfterSubtitle": "Confirm meal at alarm time",
+  "reminderCancel": "Cancel",
+  "reminderUpdate": "Update",
+  "reminderAdd": "Add",
+  "reminderTakenSnackBar": "Taken",
+  "reminderMealConfirmTitle": "Meal confirmation",
+  "reminderMealConfirmMessage": "Please take this medicine after meals.",
+  "reminderMealConfirmQuestion": "Have you finished your meal?",
+  "reminderMealConfirmRecommendation": "We recommend taking it within 30 minutes after meals.",
+  "reminderMealConfirmNotYet": "Not yet",
+  "reminderMealConfirmDone": "Done",
+  "reminderLaterTitle": "Reminder",
+  "reminderLaterMessage": "Please take your medicine after eating.\nThe reminder will stay active.",
+  "reminderLaterOk": "OK",
+  "reminderTimeToTakeMessage": "Time to take your medicine",
+  "reminderTakenButton": "I took it",
+  "reminderCloseButton": "Close",
+  "homeTabLabel": "Home",
+  "historyTabLabel": "History",
+  "placeholderComingSoon": "{title} - Coming Soon",
+  "@placeholderComingSoon": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "placeholderUnderDevelopment": "This feature is under development",
+  "serviceENT": "ENT",
+  "serviceDentistry": "Dentistry",
+  "servicePsychosomaticMedicine": "Psychosomatic Medicine"
+}
